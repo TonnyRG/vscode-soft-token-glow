@@ -1,0 +1,5 @@
+soft-token-glow-backups/
+*.applied.json
+*.backup.*
+.DS_Store
+Thumbs.db

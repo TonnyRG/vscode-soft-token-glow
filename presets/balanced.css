@@ -1,0 +1,80 @@
+/* Soft Token Glow preset: balanced.
+   A softer everyday glow that keeps edges readable. */
+
+:root {
+	--stg-main-r1: 1px;
+	--stg-main-a1: 82%;
+	--stg-main-r2: 6px;
+	--stg-main-a2: 46%;
+	--stg-main-r3: 15px;
+	--stg-main-a3: 26%;
+	--stg-main-r4: 28px;
+	--stg-main-a4: 12%;
+
+	--stg-comment-r1: 1px;
+	--stg-comment-a1: 52%;
+	--stg-comment-r2: 6px;
+	--stg-comment-a2: 26%;
+	--stg-comment-r3: 14px;
+	--stg-comment-a3: 12%;
+
+	--stg-emphasis-r1: 1px;
+	--stg-emphasis-a1: 90%;
+	--stg-emphasis-r2: 7px;
+	--stg-emphasis-a2: 58%;
+	--stg-emphasis-r3: 18px;
+	--stg-emphasis-a3: 34%;
+	--stg-emphasis-r4: 32px;
+	--stg-emphasis-a4: 16%;
+}
+
+.monaco-editor .view-lines .view-line span,
+.monaco-editor .view-lines span[class*="mtk"] {
+	text-shadow:
+		0 0 var(--stg-main-r1) color-mix(in srgb, currentColor var(--stg-main-a1), transparent),
+		0 0 var(--stg-main-r2) color-mix(in srgb, currentColor var(--stg-main-a2), transparent),
+		0 0 var(--stg-main-r3) color-mix(in srgb, currentColor var(--stg-main-a3), transparent),
+		0 0 var(--stg-main-r4) color-mix(in srgb, currentColor var(--stg-main-a4), transparent) !important;
+	-webkit-font-smoothing: antialiased;
+}
+
+.monaco-editor .view-lines span.mtki,
+.monaco-editor .view-lines span[class~="mtk3"],
+.monaco-editor .view-lines span[class~="mtk4"] {
+	text-shadow:
+		0 0 var(--stg-comment-r1) color-mix(in srgb, currentColor var(--stg-comment-a1), transparent),
+		0 0 var(--stg-comment-r2) color-mix(in srgb, currentColor var(--stg-comment-a2), transparent),
+		0 0 var(--stg-comment-r3) color-mix(in srgb, currentColor var(--stg-comment-a3), transparent) !important;
+}
+
+.monaco-editor .view-lines span.mtkb,
+.monaco-editor .view-lines span[class~="mtk8"],
+.monaco-editor .view-lines span[class~="mtk9"],
+.monaco-editor .view-lines span[class~="mtk10"],
+.monaco-editor .view-lines span[class~="mtk11"],
+.monaco-editor .view-lines span[class~="mtk12"],
+.monaco-editor .view-lines span[class~="mtk13"],
+.monaco-editor .view-lines span[class~="mtk14"],
+.monaco-editor .view-lines span[class~="mtk15"],
+.monaco-editor .view-lines span[class~="mtk16"] {
+	text-shadow:
+		0 0 var(--stg-emphasis-r1) color-mix(in srgb, currentColor var(--stg-emphasis-a1), transparent),
+		0 0 var(--stg-emphasis-r2) color-mix(in srgb, currentColor var(--stg-emphasis-a2), transparent),
+		0 0 var(--stg-emphasis-r3) color-mix(in srgb, currentColor var(--stg-emphasis-a3), transparent),
+		0 0 var(--stg-emphasis-r4) color-mix(in srgb, currentColor var(--stg-emphasis-a4), transparent) !important;
+}
+
+.monaco-editor .view-lines,
+.monaco-editor .view-layer {
+	filter: none !important;
+}
+
+.monaco-editor .cursor,
+.monaco-editor .cursors-layer,
+.monaco-editor .view-overlays,
+.monaco-editor .margin,
+.monaco-editor .glyph-margin,
+.monaco-editor .lines-decorations {
+	text-shadow: none !important;
+	filter: none !important;
+}

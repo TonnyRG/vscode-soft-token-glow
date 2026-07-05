@@ -1,0 +1,71 @@
+/* Soft Token Glow preset: crisp.
+   Shorter radii and lower haze for sharp long-reading sessions. */
+
+:root {
+	--stg-main-r1: 1px;
+	--stg-main-a1: 76%;
+	--stg-main-r2: 4px;
+	--stg-main-a2: 32%;
+	--stg-main-r3: 10px;
+	--stg-main-a3: 14%;
+
+	--stg-comment-r1: 1px;
+	--stg-comment-a1: 42%;
+	--stg-comment-r2: 4px;
+	--stg-comment-a2: 18%;
+
+	--stg-emphasis-r1: 1px;
+	--stg-emphasis-a1: 86%;
+	--stg-emphasis-r2: 5px;
+	--stg-emphasis-a2: 44%;
+	--stg-emphasis-r3: 12px;
+	--stg-emphasis-a3: 20%;
+}
+
+.monaco-editor .view-lines .view-line span,
+.monaco-editor .view-lines span[class*="mtk"] {
+	text-shadow:
+		0 0 var(--stg-main-r1) color-mix(in srgb, currentColor var(--stg-main-a1), transparent),
+		0 0 var(--stg-main-r2) color-mix(in srgb, currentColor var(--stg-main-a2), transparent),
+		0 0 var(--stg-main-r3) color-mix(in srgb, currentColor var(--stg-main-a3), transparent) !important;
+	-webkit-font-smoothing: antialiased;
+}
+
+.monaco-editor .view-lines span.mtki,
+.monaco-editor .view-lines span[class~="mtk3"],
+.monaco-editor .view-lines span[class~="mtk4"] {
+	text-shadow:
+		0 0 var(--stg-comment-r1) color-mix(in srgb, currentColor var(--stg-comment-a1), transparent),
+		0 0 var(--stg-comment-r2) color-mix(in srgb, currentColor var(--stg-comment-a2), transparent) !important;
+}
+
+.monaco-editor .view-lines span.mtkb,
+.monaco-editor .view-lines span[class~="mtk8"],
+.monaco-editor .view-lines span[class~="mtk9"],
+.monaco-editor .view-lines span[class~="mtk10"],
+.monaco-editor .view-lines span[class~="mtk11"],
+.monaco-editor .view-lines span[class~="mtk12"],
+.monaco-editor .view-lines span[class~="mtk13"],
+.monaco-editor .view-lines span[class~="mtk14"],
+.monaco-editor .view-lines span[class~="mtk15"],
+.monaco-editor .view-lines span[class~="mtk16"] {
+	text-shadow:
+		0 0 var(--stg-emphasis-r1) color-mix(in srgb, currentColor var(--stg-emphasis-a1), transparent),
+		0 0 var(--stg-emphasis-r2) color-mix(in srgb, currentColor var(--stg-emphasis-a2), transparent),
+		0 0 var(--stg-emphasis-r3) color-mix(in srgb, currentColor var(--stg-emphasis-a3), transparent) !important;
+}
+
+.monaco-editor .view-lines,
+.monaco-editor .view-layer {
+	filter: none !important;
+}
+
+.monaco-editor .cursor,
+.monaco-editor .cursors-layer,
+.monaco-editor .view-overlays,
+.monaco-editor .margin,
+.monaco-editor .glyph-margin,
+.monaco-editor .lines-decorations {
+	text-shadow: none !important;
+	filter: none !important;
+}
